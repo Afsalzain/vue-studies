@@ -12,7 +12,7 @@ const openReadmeInEditor = () => fetch('/__open-in-editor?file=README.md')
 <template>
   <WelcomeItem>
     <template #icon>
-      <DocumentationIcon />
+      
     </template>
     <template #heading>Documentation</template>
 
